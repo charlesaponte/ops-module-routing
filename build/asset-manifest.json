@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/ots/static/css/main.b3693bdc.css",
+    "main.js": "/ots/static/js/main.c65724c1.js",
+    "ops_module_work_orders.js": "/ots/remoteEntry.js",
+    "static/js/453.39ae8d3c.chunk.js": "/ots/static/js/453.39ae8d3c.chunk.js",
+    "static/css/111.327eebc9.chunk.css": "/ots/static/css/111.327eebc9.chunk.css",
+    "static/js/111.f9f776de.chunk.js": "/ots/static/js/111.f9f776de.chunk.js",
+    "index.html": "/ots/index.html",
+    "main.b3693bdc.css.map": "/ots/static/css/main.b3693bdc.css.map",
+    "main.c65724c1.js.map": "/ots/static/js/main.c65724c1.js.map",
+    "remoteEntry.js.map": "/ots/remoteEntry.js.map",
+    "453.39ae8d3c.chunk.js.map": "/ots/static/js/453.39ae8d3c.chunk.js.map",
+    "111.327eebc9.chunk.css.map": "/ots/static/css/111.327eebc9.chunk.css.map",
+    "111.f9f776de.chunk.js.map": "/ots/static/js/111.f9f776de.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b3693bdc.css",
+    "static/js/main.c65724c1.js"
+  ]
+}

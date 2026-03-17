@@ -1,0 +1,12 @@
+{
+  "status": "healthy",
+  "service": "ops-module-work-orders",
+  "version": "0.1.0",
+  "timestamp": "2024-12-03T00:00:00Z",
+  "uptime": "running",
+  "moduleFederation": {
+    "enabled": true,
+    "remoteEntry": "/ots/remoteEntry.js"
+  }
+}
+
